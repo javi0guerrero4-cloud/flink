@@ -62,7 +62,7 @@ flake8 = [
 ]
 sphinx = [
     "Sphinx==7.4.7",
-    "Docutils==0.21.2",
+    "Docutils==0.23.1",
     "pydata_sphinx_theme==0.16.1",
     "sphinx_mdinclude==0.6.2",
     "sphinx-intl==2.3.2"
